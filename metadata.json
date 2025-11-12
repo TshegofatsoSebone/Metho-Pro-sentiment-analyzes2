@@ -1,0 +1,5 @@
+{
+  "name": "MethoPro Sentiment Analysis",
+  "description": "An interactive and visually appealing web dashboard that analyzes sentiment in text data (e.g., customer reviews or social media posts), allowing users to explore emotional tone, confidence scores, and sentiment drivers using the Gemini API.",
+  "requestFramePermissions": []
+}

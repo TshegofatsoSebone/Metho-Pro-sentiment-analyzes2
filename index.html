@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MethoPro Sentiment Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* For custom scrollbar styling */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: hsl(var(--color-bg-100));
+      }
+      ::-webkit-scrollbar-thumb {
+        background: hsl(var(--color-bg-400));
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: hsl(var(--color-bg-500));
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: 'hsl(var(--color-primary) / <alpha-value>)',
+              accent: 'hsl(var(--color-accent) / <alpha-value>)',
+              'bg-base': 'hsl(var(--color-bg-base) / <alpha-value>)',
+              'bg-100': 'hsl(var(--color-bg-100) / <alpha-value>)',
+              'bg-200': 'hsl(var(--color-bg-200) / <alpha-value>)',
+              'bg-300': 'hsl(var(--color-bg-300) / <alpha-value>)',
+              'bg-400': 'hsl(var(--color-bg-400) / <alpha-value>)',
+              'bg-500': 'hsl(var(--color-bg-500) / <alpha-value>)',
+              'text-base': 'hsl(var(--color-text-base) / <alpha-value>)',
+              'text-muted': 'hsl(var(--color-text-muted) / <alpha-value>)',
+              'text-inverted': 'hsl(var(--color-text-inverted) / <alpha-value>)',
+              'text-accent': 'hsl(var(--color-text-accent) / <alpha-value>)',
+              positive: 'hsl(var(--color-positive) / <alpha-value>)',
+              'positive-muted': 'hsl(var(--color-positive-muted) / <alpha-value>)',
+              negative: 'hsl(var(--color-negative) / <alpha-value>)',
+              'negative-muted': 'hsl(var(--color-negative-muted) / <alpha-value>)',
+              neutral: 'hsl(var(--color-neutral) / <alpha-value>)',
+              'neutral-muted': 'hsl(var(--color-neutral-muted) / <alpha-value>)',
+            },
+          },
+        },
+      };
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.553.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "jspdf": "https://aistudiocdn.com/jspdf@^2.5.1",
+    "jspdf-autotable": "https://aistudiocdn.com/jspdf-autotable@^3.8.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-bg-100 text-text-base">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
